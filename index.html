@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Idea OS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Optional left sidebar (collapsed by default) -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h2>Idea OS</h2>
+                <button class="sidebar-toggle" id="sidebarToggle" aria-label="Toggle sidebar">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+            <nav class="sidebar-nav">
+                <div class="section-list" id="sectionList">
+                    <!-- Sections will be dynamically added here -->
+                </div>
+                <button class="add-section-btn" id="addSectionBtn">+ New Section</button>
+            </nav>
+        </aside>
+
+        <!-- Main workspace -->
+        <main class="workspace">
+            <!-- Top input area -->
+            <div class="top-input-area">
+                <input 
+                    type="text" 
+                    class="plan-input" 
+                    id="planInput" 
+                    placeholder="What's the plan?"
+                    autocomplete="off"
+                />
+                <button class="add-note-btn" id="addNoteBtn" aria-label="Add note">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M10 4V16M4 10H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Main canvas for notes -->
+            <div class="canvas" id="canvas">
+                <!-- Notes and groups will be dynamically added here -->
+            </div>
+
+            <!-- Floating action bar (shown when notes are selected) -->
+            <div class="floating-action-bar" id="floatingActionBar">
+                <button class="action-btn group-btn" id="groupBtn" title="Group selected notes">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <rect x="2" y="2" width="5" height="5" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                        <rect x="9" y="2" width="5" height="5" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                        <rect x="2" y="9" width="5" height="5" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                        <rect x="9" y="9" width="5" height="5" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                    </svg>
+                    Group
+                </button>
+                <button class="action-btn section-btn" id="assignSectionBtn" title="Assign to section">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <path d="M3 4H13M3 8H13M3 12H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    Assign
+                </button>
+                <button class="action-btn delete-btn" id="deleteBtn" title="Delete selected notes">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <path d="M4 4L12 12M12 4L4 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    Delete
+                </button>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
